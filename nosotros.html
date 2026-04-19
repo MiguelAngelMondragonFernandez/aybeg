@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Quiénes somos?</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+.contenedor-about {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.banner-titulo {
+    background-color: #999999;
+    color: #111;
+    text-align: center;
+    padding: 15px 10px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.banner-titulo h2 {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: normal;
+}
+
+.quienes-somos-content {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.texto-about {
+    flex: 1;
+    line-height: 1.5;
+}
+
+.texto-about p, .texto-seccion p {
+    margin: 0;
+}
+
+.imagen-logo-aybeg {
+    flex: 0 0 40%;
+    background-color: #000;
+    display: flex;
+}
+
+.imagen-logo-aybeg img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.texto-seccion {
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.foto-familia-placeholder {
+    background-color: #999999;
+    color: white;
+    height: 300px;
+    max-width: 600px;
+    margin: 50px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .quienes-somos-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .imagen-logo-aybeg {
+        width: 100%;
+        max-width: 400px;
+    }
+    
+    .foto-familia-placeholder {
+        height: 250px;
+    }
+}
+</style>
+<body>
+    <div id="navbar" class="navbar"></div>
+
+    <main class="contenedor-about">
+        <div class="banner-titulo">
+            <h2>¿Quiénes somos?</h2>
+        </div>
+        <div class="quienes-somos-content">
+            <div class="texto-about">
+                <p>Somos AYBEG un negocio familiar que se dedica al diseño y confección de moda en Chihuahua, México.</p>
+                <br>
+                <p>Diseñamos y confeccionamos vestidos para ocasiones especiales, para mujeres de cualquier edad, brindando un servicio especializado para cada talla, cuerpo y personalidad. Especializados en satisfacer las necesidades únicas de cada mujer</p>
+            </div>
+            <div class="imagen-logo-aybeg">
+                <img src="./imgs/Logo Npe.png" style="filter: invert(100%); width: 150px;padding: 10px;" alt="Logo AYBEG Alta Costura">
+            </div>
+        </div>
+
+        <div class="banner-titulo">
+            <h2>Misión</h2>
+        </div>
+        <div class="texto-seccion">
+            <p>Un negocio familiar que se dedica al diseño y confección de moda para ocasiones especiales para mujeres de cualquier edad, brindando un servicio especializado para cada talla, cuerpo y personalidad especializados en satisfacer las necesidades únicas de cada mujer.</p>
+        </div>
+
+        <div class="banner-titulo">
+            <h2>Visión</h2>
+        </div>
+        <div class="texto-seccion">
+            <p>Consolidar la identidad oficial de la marca AYBEG para su reconocimiento a gran escala en redes sociales, siendo percibida como una casa de modas confiable y de buena calidad con un impacto positivo en las mujeres consumidoras.</p>
+        </div>
+
+        <div class="foto-familia-placeholder" style="background-color: #fff;">
+            <img src="./imgs/Logo Npe.png" alt="Logo de la familia" style="max-height: 100%; max-width: 100%; object-fit: contain;">
+        </div>
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="./app.js"></script>
+</body>
+</html>

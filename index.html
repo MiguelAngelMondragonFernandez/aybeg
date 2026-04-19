@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<style>
+.header {
+    background-color: #919191;
+    padding: 20px;
+    margin-bottom: 30px; 
+}
+
+.contenedor-principal {
+    padding: 20px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.selector-categorias {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 15px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.categoria {
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 40px;
+    position: relative;
+    color: white;
+    background-size: cover;
+    background-position: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-blend-mode: multiply;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+.btn-ver {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.contenido h3 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .selector-categorias {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .selector-categorias {
+        grid-template-columns: 1fr;
+    }
+    
+    .categoria {
+        height: 300px;
+    }
+}
+
+
+.servicios-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 800px; 
+    margin: 40px auto;
+    text-align: left;
+    padding: 0 20px;
+}
+
+.servicio-item {
+    display: flex;
+    gap: 20px;
+    align-items: stretch; 
+}
+
+.servicio-imagen {
+    background-color: #919191;
+    color: #000;
+    width: 250px;
+    height: 180px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    overflow: hidden;
+}
+
+.servicio-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.servicio-contenido {
+    flex: 1; 
+    display: flex;
+    flex-direction: column;
+}
+
+.servicio-titulo {
+    background-color: #919191;
+    color: #000;
+    padding: 10px;
+    text-align: center;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.servicio-texto {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #333;
+}
+
+.contenedor-btn-contacto {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn-contacto-servicios {
+    background-color: #919191;
+    color: #000;
+    border: none;
+    padding: 12px 60px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-contacto-servicios:hover {
+    background-color: #7a7a7a;
+}
+
+@media (max-width: 600px) {
+    .servicio-item {
+        flex-direction: column; 
+    }
+    .servicio-imagen {
+        width: 100%;
+        height: 200px;
+    }
+}
+
+
+
+
+</style>
+
+<body>
+    <div id="navbar" name="inicio" class="navbar">
+    </div>
+    <div class="contenedor-principal">
+        <div style="margin-top: 10px;" class="header">
+            <h2 style="margin: 0; font-size: 2.2rem; font-weight: normal; color: #000;">ENCUENTRA LO MEJOR PARA ESA OCASIÓN ESPECIAL</h2>
+        </div>
+        <div class="selector-categorias">
+            <div class="categoria card-bodas"
+                style="background-image: url('./imgs/490788331_2027275814437844_3735311482605652537_n.jpg');">
+                <div class="contenido">
+                    <h3>Bodas</h3>
+                    <button onclick="location.href='./vestidosNovia.html'" class="btn-ver">Ver más</button>
+                </div>
+            </div>
+
+            <div class="categoria card-xv"
+                style="background-image: url('./imgs/489959485_2024040858094673_7039563069215022097_n.jpg');">
+                <div class="contenido">
+                    <h3>XV</h3>
+                    <button onclick="location.href='./vestidosNovia.html'" class="btn-ver">Ver más</button>
+                </div>
+            </div>
+
+            <div class="categoria card-ninas"
+                style="background-image: url('./imgs/IMG_3756.JPG');">
+                <div class="contenido">
+                    <h3>Niñas</h3>
+                    <button onclick="location.href='./vestidosNinas.html'" class="btn-ver">Ver más</button>
+                </div>
+            </div>
+        </div>
+        <div style="margin-top: 10px;" class="header">
+            <h2 style="margin: 0; font-size: 2.2rem; font-weight: normal; color: #000;">Servicios adicionales</h2>
+        </div>
+        
+        <div class="servicios-lista">
+            
+            <div class="servicio-item">
+                <div class="servicio-imagen">
+                    <img src="./imgs/modista.png" alt="Servicios de modista">
+                </div>
+                <div class="servicio-contenido">
+                    <div class="servicio-titulo">Servicios de modista</div>
+                    <div class="servicio-texto">
+                        Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.
+                    </div>
+                </div>
+            </div>
+
+            <div class="servicio-item">
+                <div class="servicio-imagen">
+                    <img src="./imgs/pruebas.png" alt="Pruebas en linea">
+                </div>
+                <div class="servicio-contenido">
+                    <div class="servicio-titulo">Pruebas en linea</div>
+                    <div class="servicio-texto">
+                        Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.
+                    </div>
+                </div>
+            </div>
+
+            <div class="contenedor-btn-contacto">
+                <button onclick="location.href='./contacto.html'" class="btn-contacto-servicios">Contacto</button>
+            </div>
+
+        </div>
+    </div>
+    <div id="footer"></div>
+    <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sección de Ventas</title>
+    <link rel="stylesheet" href="./styles.css">
+    <style>
+        .contenedor-ventas {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        .titulo-seccion {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            font-weight: normal;
+        }
+
+        .banner-categoria {
+            background-color: #999999;
+            color: #000;
+            padding: 15px;
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+        }
+
+        .grid-productos {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        .tarjeta-producto {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .imagen-placeholder {
+            width: 100%;
+            aspect-ratio: 3 / 4;
+            background-color: #999999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #000;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .nombre-producto {
+            font-size: 0.9rem;
+            font-weight: bold;
+            min-height: 40px;
+            margin-bottom: 5px;
+        }
+
+        .precio-producto {
+            font-size: 1rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .btn-informacion {
+            background-color: #e0e0e0;
+            color: #000;
+            border: none;
+            padding: 10px 0;
+            width: 80%;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .btn-informacion:hover {
+            background-color: #c8c8c8;
+        }
+
+        .img-producto {
+            width: 100%;
+            aspect-ratio: 3 / 4;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        @media (max-width: 1024px) {
+            .grid-productos { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 600px) {
+            .grid-productos { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div id="navbar" class="navbar"></div>
+
+    <main class="contenedor-ventas">
+        <div class="banner-categoria">
+            <h2>Vestidos de BODA</h2>
+        </div>
+
+        <div id="productos" name="novias" class="grid-productos">
+        </div>
+    </main>
+
+    <div id="footer" class="footer"></div>
+    <script src="./app.js"></script>
+    <script src="./vestidos.js"></script>
+</body>
+</html>

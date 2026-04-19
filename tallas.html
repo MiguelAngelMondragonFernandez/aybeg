@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tallas</title>
+    <link rel="stylesheet" href="./styles.css">
+    <style>
+        .contenedor-tallas {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        .titulo-principal {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #000;
+        }
+
+        .subtitulo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-align: left;
+            padding-left: 5%;
+        }
+
+        .contenedor-tabla {
+            overflow-x: auto;
+        }
+
+        .tabla-tallas {
+            width: 90%;
+            margin: 0 auto;
+            border-collapse: collapse;
+            border: 3px solid #000;
+        }
+
+        .tabla-tallas th, .tabla-tallas td {
+            border: 2px solid #000;
+            padding: 15px;
+            font-size: 1.2rem;
+            text-align: center;
+        }
+
+        .tabla-tallas th {
+            background-color: #999999;
+            color: #000;
+            font-weight: bold;
+        }
+
+        .col-gris {
+            background-color: #b3b3b3;
+            font-weight: bold;
+            width: 30%;
+        }
+
+        @media (max-width: 600px) {
+            .subtitulo { padding-left: 0; text-align: center; }
+            .tabla-tallas { width: 100%; }
+            .tabla-tallas th, .tabla-tallas td { font-size: 1rem; padding: 10px; }
+        }
+    </style>
+</head>
+<body>
+    <div id="navbar" class="navbar"></div>
+
+    <main class="contenedor-tallas">
+        <h1 class="titulo-principal">Encuentra su talla (niñas)</h1>
+        <h2 class="subtitulo">Rangos de altura aproximado</h2>
+        
+        <div class="contenedor-tabla">
+            <table class="tabla-tallas">
+                <thead>
+                    <tr>
+                        <th class="col-gris">Edad</th>
+                        <th>Altura en cm</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td class="col-gris">2 años</td><td>Menos de 0.90</td></tr>
+                    <tr><td class="col-gris">3 años</td><td>91-100</td></tr>
+                    <tr><td class="col-gris">4 años</td><td>101-107</td></tr>
+                    <tr><td class="col-gris">5 años</td><td>108-114</td></tr>
+                    <tr><td class="col-gris">6 años</td><td>114-120</td></tr>
+                    <tr><td class="col-gris">7 años</td><td>121-126</td></tr>
+                    <tr><td class="col-gris">8 años</td><td>127-132</td></tr>
+                    <tr><td class="col-gris">9 años</td><td>133-138</td></tr>
+                    <tr><td class="col-gris">10 años</td><td>139-145</td></tr>
+                    <tr><td class="col-gris">11 años</td><td>146-152</td></tr>
+                    <tr><td class="col-gris">12 años</td><td>153-158</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <div id="footer" class="footer"></div>
+    <script src="./app.js"></script>
+</body>
+</html>

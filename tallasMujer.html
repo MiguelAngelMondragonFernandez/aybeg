@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tallas - Mujer</title>
+    <link rel="stylesheet" href="./styles.css">
+    <style>
+        .contenedor-tallas {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        .titulo-principal {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            color: #000;
+        }
+        
+        .texto-ayuda {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+        }
+
+        .subtitulo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+
+        .contenedor-tabla {
+            overflow-x: auto;
+            margin-bottom: 40px;
+        }
+
+        .tabla-tallas {
+            width: 100%;
+            border-collapse: collapse;
+            border: 3px solid #000;
+        }
+
+        .tabla-tallas th, .tabla-tallas td {
+            border: 2px solid #000;
+            padding: 15px;
+            font-size: 1.1rem;
+            text-align: center;
+        }
+
+        .tabla-tallas th {
+            background-color: #999999;
+            color: #000;
+            font-weight: bold;
+        }
+
+        .col-gris {
+            background-color: #b3b3b3;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .tabla-tallas th, .tabla-tallas td { font-size: 0.9rem; padding: 10px; }
+        }
+    </style>
+</head>
+<body>
+    <div id="navbar" class="navbar"></div>
+
+    <main class="contenedor-tallas">
+        <h1 class="titulo-principal">Tus medidas</h1>
+        <p class="texto-ayuda">Encuentra la talla que mejor te queda</p>
+        
+        <div class="contenedor-tabla">
+            <table class="tabla-tallas">
+                <thead>
+                    <tr>
+                        <th class="col-gris">Talla</th>
+                        <th>Contorno<br>cintura (cm)</th>
+                        <th>Contorno<br>caderas (cm)</th>
+                        <th>Largo (cm)</th>
+                        <th>Muslo (cm)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td class="col-gris">CH</td><td>70</td><td>97</td><td>101</td><td>58.5</td></tr>
+                    <tr><td class="col-gris">M</td><td>74</td><td>101</td><td>102.5</td><td>60.5</td></tr>
+                    <tr><td class="col-gris">G</td><td>80</td><td>107</td><td>104</td><td>63.5</td></tr>
+                    <tr><td class="col-gris">XG</td><td>86</td><td>113</td><td>105.5</td><td>66.5</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2 class="subtitulo">Rangos de altura bajo/alto</h2>
+        
+        <div class="contenedor-tabla">
+            <table class="tabla-tallas">
+                <thead>
+                    <tr>
+                        <th colspan="2">Altura en cm</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td class="col-gris" style="width: 30%;">Muy baja</td><td>Menos de 1.52</td></tr>
+                    <tr><td class="col-gris">Baja</td><td>1.54-1.57</td></tr>
+                    <tr><td class="col-gris">Media</td><td>1.58-1.69</td></tr>
+                    <tr><td class="col-gris">Alta</td><td>Más de 1.70</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <div id="footer" class="footer"></div>
+    <script src="./app.js"></script>
+</body>
+</html>

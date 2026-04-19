@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preguntas Frecuentes</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<style>
+.contenedor-faq {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.titulo-faq {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #000;
+}
+
+.faq-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.faq-item summary {
+    background-color: #dcdcdc;
+    color: #000;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    list-style: none;
+    transition: background-color 0.3s ease;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary:hover {
+    background-color: #c8c8c8;
+}
+
+.faq-respuesta {
+    background-color: #fff;
+    border: 1px solid #000;
+    border-radius: 10px;
+    padding: 15px 30px;
+    margin-top: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.faq-respuesta p {
+    margin: 0;
+}
+
+.btn-pregunta {
+    background-color: #a6a6a6;
+    color: #000;
+    border: none;
+    padding: 12px 40px;
+    border-radius: 25px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-pregunta:hover {
+    background-color: #8c8c8c;
+    transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+    .titulo-faq {
+        font-size: 2rem;
+    }
+    .faq-item summary {
+        font-size: 1rem;
+        padding: 15px;
+    }
+}
+</style>
+<body>
+    <div id="navbar" class="navbar"></div>
+
+    <main class="contenedor-faq">
+        <h1 class="titulo-faq">PREGUNTAS FRECUENTES</h1>
+
+        <div class="faq-lista">
+            <details class="faq-item">
+                <summary>¿Realizan vestidos a la medida?</summary>
+                <div class="faq-respuesta">
+                    <p>Sí, realizamos vestidos sobre medida ajustados a tus necesidades y preferencias.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>¿Cuánto tiempo tarda la entrega de un vestido?</summary>
+                <div class="faq-respuesta">
+                    <p>El tiempo de entrega estándar es de 3 a 4 semanas, dependiendo de la complejidad del diseño.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>¿Puedo agendar una cita para probarme vestidos?</summary>
+                <div class="faq-respuesta">
+                    <p>¡Claro que sí! Contáctanos para agendar tu cita en nuestro estudio.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>¿Qué tallas manejan?</summary>
+                <div class="faq-respuesta">
+                    <p>Manejamos desde la talla XS hasta XXL, y tallas personalizadas bajo pedido.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>¿Hacen envíos a todo el país?</summary>
+                <div class="faq-respuesta">
+                    <p>Sí, realizamos envíos a todo México mediante paquetería segura.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>¿Cuál es la forma de pago?</summary>
+                <div class="faq-respuesta">
+                    <p>Aceptamos efectivo, transferencias bancarias y tarjetas de crédito/débito.</p>
+                </div>
+            </details>
+
+            <details class="faq-item" open>
+                <summary>¿Puedo hacer cambios o devoluciones?</summary>
+                <div class="faq-respuesta">
+                    <p>Depende del tipo de compra. Los vestidos personalizados no tienen devolución, pero los de catálogo pueden aplicar cambios bajo ciertas condiciones.</p>
+                </div>
+            </details>
+        </div>
+
+        <button class="btn-pregunta">+ Haz tu pregunta</button>
+    </main>
+    <div id="footer"></div>
+    <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="./styles.css">
+    <style>
+        .contenedor-contacto {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        .titulo-contacto {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            font-weight: normal;
+        }
+
+        .layout-contacto {
+            display: flex;
+            gap: 30px;
+            align-items: stretch;
+        }
+
+        .seccion-iconos {
+            flex: 1;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .tarjeta-contacto {
+            background-color: #aeb5b8;
+            padding: 30px 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .icono-circulo {
+            width: 70px;
+            height: 70px;
+            background-color: #000;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .icono-circulo svg {
+            fill: white;
+            width: 35px;
+            height: 35px;
+        }
+
+        .tarjeta-contacto p {
+            margin: 0;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .seccion-servicios {
+            flex: 1.5;
+            background-color: #e0e0e0;
+            padding: 40px 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .titulo-servicios {
+            background-color: #999999;
+            color: #000;
+            padding: 15px 30px;
+            font-size: 2rem;
+            margin-bottom: 30px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .texto-servicios {
+            text-align: left;
+            line-height: 1.5;
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+        }
+
+        .btn-whatsapp-contacto {
+            background-color: #999999;
+            color: #000;
+            border: none;
+            padding: 12px 40px;
+            border-radius: 10px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .btn-whatsapp-contacto:hover {
+            background-color: #7a7a7a;
+        }
+
+        @media (max-width: 768px) {
+            .layout-contacto {
+                flex-direction: column;
+            }
+            .titulo-servicios {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="navbar" class="navbar"></div>
+
+    <main class="contenedor-contacto">
+        <h1 class="titulo-contacto">Contacto</h1>
+
+        <div class="layout-contacto">
+            <div class="seccion-iconos">
+                <div class="tarjeta-contacto">
+                    <div class="icono-circulo">
+                        <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    </div>
+                    <p>
+                        +52 777 395 0658
+                        Nueva España 108
+                    </p>
+                </div>
+                <div class="tarjeta-contacto">
+                    <div class="icono-circulo">
+                        <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                    </div>
+                    <p>+52 777 395 0658</p>
+                </div>
+                <div class="tarjeta-contacto">
+                    <div class="icono-circulo">
+                        <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    </div>
+                    <p>+52 777 395 0658</p>
+                </div>
+                <div class="tarjeta-contacto">
+                    <div class="icono-circulo">
+                        <svg viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2m13 2h-2.5A3.5 3.5 0 0 0 12 8.5V11h-2v3h2v7h3v-7h3v-3h-3V9a1 1 0 0 1 1-1h2V5z"/></svg>
+                    </div>
+                    <p>+52 777 395 0658</p>
+                </div>
+            </div>
+
+            <div class="seccion-servicios">
+                <div class="titulo-servicios">Servicios adicionales</div>
+                <p class="texto-servicios">
+                    Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.
+                </p>
+                <button onclick="location.href='./contacto.html'" class="btn-whatsapp-contacto">Whatsapp</button>
+            </div>
+        </div>
+    </main>
+
+    <div id="footer" class="footer"></div>
+    <script src="./app.js"></script>
+</body>
+</html>
