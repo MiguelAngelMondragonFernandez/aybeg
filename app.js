@@ -43,9 +43,9 @@ addEventListener('DOMContentLoaded', () => {
 
         <div class="footer-column">
             <h3>Redes</h3>
-            <p><span>📘</span> Face</p>
-            <p><span>📸</span> Insta</p>
-            <p><span>🎵</span> Tiktok</p>
+            <p><span>📘</span> Adriana Castillo de Leon Aybeg</p>
+            <p><span>📸</span> Aybeg</p>
+            <p><span>🎵</span> Aybeg</p>
         </div>
     </div>
 </footer>`;
