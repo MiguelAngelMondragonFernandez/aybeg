@@ -9,7 +9,9 @@ addEventListener('DOMContentLoaded', () => {
         </div>
         
         <div class="nav-center">
-        <img class="logo" style="width: 100px; height: auto;" src="./imgs/Logo Npe.png" alt="logo">
+        <a href="./index.html" aria-label="Ir al inicio">
+            <img class="logo" style="width: 100px; height: auto;" src="./imgs/Logo Npe.png" alt="logo">
+        </a>
         </div>
         
         <div class="nav-right">
